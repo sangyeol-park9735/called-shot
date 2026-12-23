@@ -1,0 +1,27 @@
+{
+  "name": "called-shot-demo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "artifacts": "node ../scripts/artifacts.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:browser": "node --test \"test/browser/*.test.mjs\""
+  },
+  "dependencies": {
+    "@ethereumjs/block": "^10.0.0",
+    "@ethereumjs/common": "^10.0.0",
+    "@ethereumjs/util": "^10.0.0",
+    "@ethereumjs/vm": "^10.0.0",
+    "@fontsource-variable/sofia-sans": "^5.2.0",
+    "@fontsource-variable/sofia-sans-extra-condensed": "^5.2.0",
+    "viem": "^2.55.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.58.0",
+    "vite": "^7.0.0"
+  }
+}
