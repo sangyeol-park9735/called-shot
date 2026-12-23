@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A vault for meme coin creators. The size of every sale is fixed before the round, hidden until the shot, and silence burns the full limit.">
+<title>Called Shot</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23141414'/%3E%3Ccircle cx='16' cy='13' r='7' fill='%23ffc71f'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-PkSRdt9I.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BxSl6ie3.css">
+</head>
+<body>
+<header>
+  <p class="brand">Called Shot</p>
+  <p class="sim">Simulation. Play tokens, real vault bytecode, running inside this page.</p>
+</header>
+<main>
+  <div class="hero">
+    <h1>Name the sale before the round. Miss it and it burns.</h1>
+    <p>Creators sell. Holders find out from the chart. This vault makes the creator fix each week's amount in advance, keeps the number hidden until the sale itself, and burns the full limit if the creator goes quiet.</p>
+  </div>
+
+  <section class="board" aria-labelledby="boardTitle">
+    <div class="board-top"><h2 id="boardTitle">Creator's tokens</h2><p id="clock" role="status"></p></div>
+    <ol id="rounds"></ol>
+    <dl id="totals"></dl>
+  </section>
+
+  <div class="table">
+    <section class="turn" aria-labelledby="turnTitle">
+      <h2 id="turnTitle">Your turn, creator</h2>
+      <div id="turn"></div>
+    </section>
+    <section class="views" aria-labelledby="viewsTitle">
+      <h2 id="viewsTitle">Who knows what right now</h2>
+      <table><thead><tr><th></th><th scope="col">You</th><th scope="col">Holders</th></tr></thead><tbody id="views"></tbody></table>
+    </section>
+  </div>
+
+  <section class="referee" aria-labelledby="refTitle">
+    <h2 id="refTitle">What the contract answered</h2>
+    <ol id="log" aria-live="polite"><li class="none">Nothing yet. Every button above sends a transaction to the vault in this page.</li></ol>
+  </section>
+
+  <section class="rules" aria-labelledby="rulesTitle">
+    <h2 id="rulesTitle">Four rules, no exceptions in the code</h2>
+    <dl>
+      <div><dt>One way out</dt><dd>Tokens leave the vault as a called sale or as ash. There is no withdraw function.</dd></div>
+      <div><dt>Zero is a call</dt><dd>A round without a sale still needs a call. Holders see that a call exists, never that it is empty.</dd></div>
+      <div><dt>Reveal is the sale</dt><dd>The number opens in the same transaction that sells it, so nobody gets a head start on it once it is on the chain.</dd></div>
+      <div><dt>Silence costs the maximum</dt><dd>No call, no shot, wrong number: the whole limit burns. Waiting to see the price first is never the cheap choice.</dd></div>
+    </dl>
+  </section>
+
+  <section class="limits" aria-labelledby="limitsTitle">
+    <h2 id="limitsTitle">What it does not stop</h2>
+    <p>It binds the tokens inside the vault. A creator can still sell from another wallet, or tell a friend the number. A shot waiting in the public mempool can be seen, so it needs a price guard or a private relay. The contract has not been audited.</p>
+  </section>
+</main>
+</body>
+</html>
